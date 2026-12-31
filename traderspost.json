@@ -1,0 +1,15 @@
+{
+    "name": "traderspost-typescript-app",
+    "description": "An empty trading app for iPhone, Android, the Mac and the browser",
+    "client": {
+        "language": "typescript",
+        "platform": "react-native",
+        "folder": ".",
+        "install": ["npm", "ci"],
+        "start": ["npm", "start"],
+        "demo": ["npm", "run", "demo"],
+        "test": ["npm", "test"],
+        "apiVariable": "EXPO_PUBLIC_TRADERSPOST_API",
+        "nameIn": ["app.json", "package.json", "package-lock.json", "README.md"]
+    }
+}

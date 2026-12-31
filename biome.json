@@ -1,0 +1,46 @@
+{
+    "$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
+    "vcs": {
+        "enabled": true,
+        "clientKind": "git",
+        "useIgnoreFile": true
+    },
+    "formatter": {
+        "indentStyle": "space",
+        "indentWidth": 4
+    },
+    "javascript": {
+        "formatter": {
+            "quoteStyle": "single",
+            "semicolons": "asNeeded",
+            "arrowParentheses": "asNeeded"
+        }
+    },
+    "linter": {
+        "enabled": true,
+        "rules": {
+            "preset": "recommended",
+            "style": {
+                "noNonNullAssertion": "error"
+            },
+            "correctness": {
+                "noReactNativeRawText": {
+                    "level": "error",
+                    "options": {
+                        "skip": ["Words", "Heading"]
+                    }
+                }
+            }
+        }
+    },
+    "assist": {
+        "actions": {
+            "source": {
+                "organizeImports": "on"
+            }
+        }
+    },
+    "files": {
+        "includes": ["**", "!ios", "!android", "!dist", "!package-lock.json"]
+    }
+}

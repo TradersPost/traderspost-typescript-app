@@ -1,0 +1,60 @@
+{
+    "name": "traderspost-typescript-app",
+    "version": "1.0.0",
+    "private": true,
+    "main": "expo-router/entry",
+    "engines": {
+        "node": ">=24"
+    },
+    "scripts": {
+        "start": "node scripts/run.mts",
+        "demo": "node scripts/run.mts --demo",
+        "lint": "biome check .",
+        "format": "biome check --write .",
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run",
+        "check": "npm run lint && npm run typecheck && npm test && expo export --platform all"
+    },
+    "dependencies": {
+        "@traderspost/accounts": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.15.0/traderspost-accounts-0.10.0.tgz",
+        "@traderspost/react-native": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.15.0/traderspost-react-native-0.1.0.tgz",
+        "@traderspost/sdk": "^0.6.0",
+        "@traderspost/sign-in": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.15.0/traderspost-sign-in-0.3.0.tgz",
+        "expo": "~58.1.5",
+        "expo-constants": "~58.0.16",
+        "expo-crypto": "~58.0.9",
+        "expo-glass-effect": "~58.0.6",
+        "expo-haptics": "~58.0.8",
+        "expo-linking": "~58.0.18",
+        "expo-router": "~58.1.2",
+        "expo-secure-store": "~58.0.4",
+        "expo-sqlite": "~58.0.20",
+        "expo-status-bar": "~58.0.6",
+        "expo-system-ui": "~58.0.7",
+        "expo-web-browser": "~58.1.0",
+        "react": "19.3.0",
+        "react-dom": "19.3.0",
+        "react-native": "0.88.2",
+        "react-native-safe-area-context": "~5.11.1",
+        "react-native-screens": "~4.31.0",
+        "react-native-svg": "15.16.0",
+        "react-native-web": "^0.21.4"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "^2.6.12",
+        "@traderspost/mock": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.15.0/traderspost-mock-0.4.0.tgz",
+        "@types/node": "^26.6.12",
+        "@types/react": "~19.3.0",
+        "typescript": "~6.0.3",
+        "vitest": "^5.1.2"
+    },
+    "expo": {
+        "autolinking": {
+            "exclude": [
+                "react-native-gesture-handler",
+                "react-native-reanimated",
+                "react-native-worklets"
+            ]
+        }
+    }
+}

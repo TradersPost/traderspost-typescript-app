@@ -1,0 +1,30 @@
+{
+    "expo": {
+        "name": "traderspost-typescript-app",
+        "slug": "traderspost-typescript-app",
+        "scheme": "com.example.tradersposttypescriptapp",
+        "version": "1.0.0",
+        "orientation": "default",
+        "userInterfaceStyle": "automatic",
+        "backgroundColor": "#0e141a",
+        "ios": {
+            "bundleIdentifier": "com.example.tradersposttypescriptapp",
+            "supportsTablet": true,
+            "infoPlist": {
+                "ITSAppUsesNonExemptEncryption": false,
+                "UIViewControllerBasedStatusBarAppearance": false
+            }
+        },
+        "android": {
+            "package": "com.example.tradersposttypescriptapp",
+            "predictiveBackGestureEnabled": false
+        },
+        "plugins": [
+            "expo-router",
+            "expo-secure-store",
+            "expo-web-browser",
+            "expo-sqlite",
+            "@traderspost/react-native"
+        ]
+    }
+}
