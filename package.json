@@ -16,10 +16,10 @@
         "check": "npm run lint && npm run typecheck && npm test && expo export --platform all"
     },
     "dependencies": {
-        "@traderspost/accounts": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.19.3/traderspost-accounts-0.11.1.tgz",
-        "@traderspost/react-native": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.19.3/traderspost-react-native-0.2.2.tgz",
+        "@traderspost/accounts": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.20.1/traderspost-accounts-0.11.1.tgz",
+        "@traderspost/react-native": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.20.1/traderspost-react-native-0.2.3.tgz",
         "@traderspost/sdk": "^0.7.0",
-        "@traderspost/sign-in": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.19.3/traderspost-sign-in-0.4.1.tgz",
+        "@traderspost/sign-in": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.20.1/traderspost-sign-in-0.5.0.tgz",
         "expo": "~58.1.5",
         "expo-constants": "~58.0.16",
         "expo-crypto": "~58.0.9",
@@ -42,7 +42,7 @@
     },
     "devDependencies": {
         "@biomejs/biome": "^2.6.12",
-        "@traderspost/mock": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.19.3/traderspost-mock-0.6.1.tgz",
+        "@traderspost/mock": "https://github.com/TradersPost/traderspost-app-kit/releases/download/v0.20.1/traderspost-mock-0.6.2.tgz",
         "@types/node": "^26.6.12",
         "@types/react": "~19.3.0",
         "typescript": "~6.0.3",
