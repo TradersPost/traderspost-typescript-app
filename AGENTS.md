@@ -33,7 +33,7 @@ React Native, Expo and the [TradersPost App Kit](https://github.com/TradersPost/
 - Orders and the question before one is sent: add `@traderspost/orders`. A live chart: add `@traderspost/chart`. Take both from the
   [release](https://github.com/TradersPost/traderspost-app-kit/releases/latest) of the App Kit that `package.json` has now
 - Any other call: `node_modules/@traderspost/sdk/README.md`
-- A whole app made with all of it: https://github.com/TradersPost/traderspost-react-native-demo
+- A whole app made with all of it: https://github.com/TradersPost/traderspost-react-native-app
 - Expo: https://docs.expo.dev. Add a package with `npx expo install <package>`, which picks the version that fits
 
 ## Never break these
